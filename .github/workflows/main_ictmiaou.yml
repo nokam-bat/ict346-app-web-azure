@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: '26.x'
 
-            - name: Construire la galerie Vue
+      - name: Construire la galerie Vue
         working-directory: miaou
         run: |
           npm ci
