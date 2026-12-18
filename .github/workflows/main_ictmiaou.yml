@@ -54,5 +54,5 @@ jobs:
         with:
           app-name: 'ICTMiaou'
           slot-name: 'Production'
-          package: .
+          package: ./dist
           publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_9388AE82C6914C69ADDB02C8997D4D14 }}
